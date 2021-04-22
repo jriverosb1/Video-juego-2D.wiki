@@ -1,1 +1,1 @@
-*** # Proyecto Juego 2D
+# Proyecto Juego 2D
