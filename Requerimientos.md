@@ -1,4 +1,3 @@
 
-***
 | Código | Descripción | Usuario | Desarrollador |
 |--------------------------|----------------------------|
