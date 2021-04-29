@@ -10,4 +10,4 @@
 | Requerimiento base | RQ01 |
 | Precondiciones | |
 | Postcondiciones | |
-| Mockup | ![KPDL_Captura](https://user-images.githubusercontent.com/79289719/116499959-13185800-a873-11eb-8281-7b19b4d48d9c.png) |
+| Mockup | ![kirby-nidl-02](https://user-images.githubusercontent.com/79289719/116500155-8c17af80-a873-11eb-99b2-5f33a140e85c.png) |
