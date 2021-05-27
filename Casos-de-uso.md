@@ -6,8 +6,8 @@
 | [CU03](CU03-Movimiento-del-personaje) | Movimiento del personaje. | Alta |
 | [CU04](CU04-Enemigos-y-dinámica) | Enemigos y dinámica. | Media |
 | [CU05](CU05-Continuación-de-historia-y-segundo-nivel) | Continuación de historia y segundo nivel. | Media |
-| [CU06](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Nivel final y desenlace de la historia. | Media |
-| [CU07](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Vida del personaje. | Alta |
+| [CU06](CU06-Nivel-final-y-desenlace-de-la-historia) | Nivel final y desenlace de la historia. | Media |
+| [CU07](CU07-Vida-del-personaje) | Vida del personaje. | Alta |
 | [CU08](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Objetos para recuperar la vida del personaje. | Alta |
 | [CU09](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Muerte y guardado del personaje. | Alta |
 | [CU10](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Guardado automático. | Alta |
