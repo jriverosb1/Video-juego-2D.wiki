@@ -1,8 +1,8 @@
-### Movimiento del personaje
+### Mover al personaje
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Movimiento del personaje. |
+| Nombre | Mover al personaje. |
 | Descripción | Quiero que los movimientos sean: desplazamiento hacia la derecha y hacia la izquierda, saltar y agacharse; también tendrá botones asignados para atacar. |
 | Datos Entrada | Movimientos del jugador |
 | Datos salida | Saber sobre los controles | 
