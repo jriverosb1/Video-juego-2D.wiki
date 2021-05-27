@@ -7,7 +7,7 @@
 | Datos Entrada | Enemigos |
 | Datos salida | Como matar a los enemigos | 
 | Actor | Stefanny Peña |
-| Requerimiento base | RQ03 |
+| Requerimiento base | RQ04 |
 | Precondiciones | Creación del tutorial |
 | Postcondiciones | Matar a los enemigos |
 | Mockup | ![ee587890b27d8cd19e5c947d7386e9ad](https://user-images.githubusercontent.com/79289719/119757415-8a3d0e00-be6a-11eb-8c73-5dee48581d2f.jpg) |
