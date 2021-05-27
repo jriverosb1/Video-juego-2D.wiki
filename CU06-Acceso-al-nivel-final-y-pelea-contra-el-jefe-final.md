@@ -1,8 +1,8 @@
-### Nivel final y desenlace de la historia
+### Acceso al nivel final y pelea contra el jefe final
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Nivel final y desenlace de la historia. |
+| Nombre | Acceso al nivel final y pelea contra el jefe final. |
 | Descripción | En el último y tercer nivel el héroe debe derrotar al hechicero, para esto usará la espada previamente encontrada, si el héroe no la tiene no podrá enfrentarse al jefe. |
 | Datos Entrada | Segundo nivel |
 | Datos salida | Ultimo nivel y jefe final | 
