@@ -1,8 +1,8 @@
-### Vida del personaje
+### Conocimiento de la vida del personaje
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Vida del personaje. |
+| Nombre | Conocimiento de la vida del personaje. |
 | Descripción | La barra de vida del personaje se medirá numéricamente de 0 a 100 y se reducirá en 10 cada vez que sufra un ataque. |
 | Datos Entrada | Vida del personaje |
 | Datos salida | Puntos de salud | 
