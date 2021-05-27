@@ -1,5 +1,5 @@
 ###  Listados de casos de uso
-| Código | Nombre mas corto | Descripción | Prioridad | 
+| Código | Descripción | Nombre mas corto | Prioridad | 
 |--------|-------------|------------|--------------------|
 | [CU01](CU01-Conocimiento-de-la-historia-del-juego) | Crear un juego de plataformas y aventuras en 2D de un solo jugador, similar a Kirby nightmare in dreamland |Conocimiento de la historia del juego. | Media |
 | [CU02](CU02-Acceso-al-tutorial) | Crear en el primer nivel este se desarrolle en el calabozo del castillo deberá ser el tutorial del juego| Acceso al tutorial. | Alta |
