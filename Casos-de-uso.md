@@ -2,7 +2,7 @@
 | Código | Nombre mas corto | Prioridad | 
 |--------|-------------|------------|
 | [CU01](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Tipo de juego para su diseño e historia. | Media |
-| [CU02](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Tutorial del juego en una mazmorra. | Alta |
+| [CU02](CU02-Tutorial-del-juego-en-una-mazmorra) | Tutorial del juego en una mazmorra. | Alta |
 | [CU03](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Movimiento del personaje. | Alta |
 | [CU04](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Enemigos y dinámica. | Media |
 | [CU05](CU01-Tipo-de-juego-para-su-diseño-e-historia) | Continuación de historia y segundo nivel. | Media |
