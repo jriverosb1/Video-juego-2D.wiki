@@ -1,8 +1,8 @@
-### Tutorial del juego en una mazmorra
+### Acceso al tutorial
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Tutorial del juego en una mazmorra. |
+| Nombre | Acceso al tutorial. |
 | Descripción | Quiero que el primer nivel se desarrolle en el calabozo del castillo deberá ser el tutorial del juego. |
 | Datos Entrada | Tutorial |
 | Datos salida | Saber de que trata el juego | 
