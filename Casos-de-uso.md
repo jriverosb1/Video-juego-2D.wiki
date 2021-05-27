@@ -1,7 +1,7 @@
 ###  Listados de casos de uso
-| Código | Nombre mas corto | Prioridad | 
+| Código | Nombre mas corto | Descripción | Prioridad | 
 |--------|-------------|------------|
-| [CU01](CU01-Conocimiento-de-la-historia-del-juego) | Conocimiento de la historia del juego. | Media |
+| [CU01](CU01-Conocimiento-de-la-historia-del-juego) | |Conocimiento de la historia del juego. | Media |
 | [CU02](CU02-Acceso-al-tutorial) | Acceso al tutorial. | Alta |
 | [CU03](CU03-Movimiento-del-personaje) | Mover al personaje. | Alta |
 | [CU04](CU04-Atacar-enemigos) | Atacar enemigos. | Media |
