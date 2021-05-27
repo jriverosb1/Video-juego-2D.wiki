@@ -1,8 +1,8 @@
-### Enemigos y dinámica
+### Atacar enemigos
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Enemigos y dinámica. |
+| Nombre | Atacar enemigos. |
 | Descripción | El héroe y los enemigos atacarán con espadas, estos enemigos serán los subordinados del hechicero y los guardias del castillo. |
 | Datos Entrada | Enemigos |
 | Datos salida | Como matar a los enemigos | 
