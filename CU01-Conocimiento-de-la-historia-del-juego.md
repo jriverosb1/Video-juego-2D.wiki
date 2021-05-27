@@ -1,8 +1,8 @@
-### Tipo de juego para su diseño e historia
+### Conocimiento de la historia del juego
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Tipo de juego para su diseño e historia. |
+| Nombre | Conocimiento de la historia del juego. |
 | Descripción | Quiero un juego de plataformas y aventuras en 2D de un solo jugador, similar a Kirby nightmare in dreamland. |
 | Datos Entrada | Tipo de juego e historia |
 | Datos salida | N/A | 
