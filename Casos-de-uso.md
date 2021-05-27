@@ -1,15 +1,15 @@
 ###  Listados de casos de uso
 | Código | Nombre mas corto | Descripción | Prioridad | 
 |--------|-------------|------------|--------------------|
-| [CU01](CU01-Conocimiento-de-la-historia-del-juego) | |Conocimiento de la historia del juego. | Media |
-| [CU02](CU02-Acceso-al-tutorial) | Acceso al tutorial. | Alta |
-| [CU03](CU03-Movimiento-del-personaje) | Mover al personaje. | Alta |
-| [CU04](CU04-Atacar-enemigos) | Atacar enemigos. | Media |
-| [CU05](CU05-Acceso-al-castillo-como-segundo-nivel) | Acceso al castillo como segundo nivel. | Media |
-| [CU06](CU06-Acceso-al-nivel-final-y-pelea-contra-el-jefe-final) | Acceso al nivel final y pelea contra el jefe final. | Media |
-| [CU07](CU07-Conocimiento-de-la-vida-del-personaje) | Conocimiento de la vida del personaje. | Alta |
-| [CU08](CU08-Utilizar-pociones-para-restaurar-vida-del-personaje) | Utilizar pociones para restaurar vida del personaje. | Alta |
-| [CU09](CU09-Conocimiento-del-guardado-después-de-la-muerte-del-personaje) | Conocimiento del guardado después de la muerte del personaje. | Alta |
-| [CU10](CU10-Guardar-automático) | Guardar automático. | Alta |
-| [CU11](CU11-Acceso-a-la-pantalla-de-pausa) | Acceso a la pantalla de pausa. | Alta |
-| [CU12](CU12-Acceso-al-inicio-y-punto-de-guardado) | Acceso al inicio y punto de guardado.| Alta |
+| [CU01](CU01-Conocimiento-de-la-historia-del-juego) | Crear un juego de plataformas y aventuras en 2D de un solo jugador, similar a Kirby nightmare in dreamland |Conocimiento de la historia del juego. | Media |
+| [CU02](CU02-Acceso-al-tutorial) | Crear en el primer nivel este se desarrolle en el calabozo del castillo deberá ser el tutorial del juego| Acceso al tutorial. | Alta |
+| [CU03](CU03-Movimiento-del-personaje) |Hacer que los movimientos del personaje sean: desplazamiento hacia la derecha y hacia la izquierda, saltar y agacharse; también tendrá botones asignados para atacar| Mover al personaje. | Alta |
+| [CU04](CU04-Atacar-enemigos) | Hacer que el héroe y los enemigos atacarán con espadas, estos enemigos serán los subordinados del hechicero y los guardias del castillo| Atacar enemigos. | Media |
+| [CU05](CU05-Acceso-al-castillo-como-segundo-nivel) | Hacer que el segundo nivel una vez explicadas las mecánicas del juego el jugador luchará con los enemigos y descubrirá por qué el hechicero quiere conquistar el reino | Acceso al castillo como segundo nivel. | Media |
+| [CU06](CU06-Acceso-al-nivel-final-y-pelea-contra-el-jefe-final) | Hacer en el último y tercer nivel el héroe debe derrotar al hechicero, para esto usará la espada previamente encontrada, si el héroe no la tiene no podrá enfrentarse al jefe| Acceso al nivel final y pelea contra el jefe final. | Media |
+| [CU07](CU07-Conocimiento-de-la-vida-del-personaje) | Crear la barra de vida del personaje esta se medirá numéricamente de 0 a 100 y se reducirá en 10 cada vez que sufra un ataque |Conocimiento de la vida del personaje. | Alta |
+| [CU08](CU08-Utilizar-pociones-para-restaurar-vida-del-personaje) | Crear y diseñar dos tipos de pociones, las pociones se tomarán al seleccionarlas desde el menú de inventario, una poción restaura la vida del personaje | Utilizar pociones para restaurar vida del personaje. | Alta |
+| [CU09](CU09-Conocimiento-del-guardado-después-de-la-muerte-del-personaje) | Demostrar si el personaje pierde todas las vidas, el juego cargará la partida desde el último punto de guardado realizado por el jugador con los objetos y la barra de salud que se tuvo en ese momento del juego | Conocimiento del guardado después de la muerte del personaje. | Alta |
+| [CU10](CU10-Guardar-automático) | Crear que en el juego se deba guardar automáticamente antes de una batalla | Guardar automático. | Alta |
+| [CU11](CU11-Acceso-a-la-pantalla-de-pausa) | Crear y diseñar que durante la partida al presionar el botón "ESC" deberá aparecer un menú donde se muestre al personaje con la barra de salud y las vidas que tiene, su inventario donde se pondrán ver los objetos que tiene, un apartado de "guardar" y de “volver al menú principal” | Acceso a la pantalla de pausa. | Alta |
+| [CU12](CU12-Acceso-al-inicio-y-punto-de-guardado) | Diseñar y crear en la pantalla principal se observará un botón de inicio llamado "nuevo juego" si es la primera vez que se abre, si ya existe una partida deberá aparecer "nuevo juego" y otro botón que diga "continuar partida" | Acceso al inicio y punto de guardado.| Alta |
