@@ -1,8 +1,8 @@
-### Continuación de historia y segundo nivel
+### Acceso al castillo como segundo nivel
 | Campo | Información |
 |-------|-------------|
 | Autor | jriverosb1 - 28/04/2021|
-| Nombre | Continuación de historia y segundo nivel. |
+| Nombre | Acceso al castillo como segundo nivel. |
 | Descripción | Para el segundo nivel una vez explicadas las mecánicas del juego el jugador luchará con los enemigos y descubrirá por qué el hechicero quiere conquistar el reino. |
 | Datos Entrada | Segundo nivel |
 | Datos salida | Realización del segundo nivel | 
